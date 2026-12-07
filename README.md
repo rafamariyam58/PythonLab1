@@ -1,7 +1,7 @@
 # Rafa Mariyam
 ## MSc. Econometrics and Fintech
 
-*Second semester*
+*II semester*
 
 * Advanced Macroeconomics
 * SAPM
